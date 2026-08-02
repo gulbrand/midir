@@ -34,7 +34,7 @@ jack-sys = { version = "0.5", optional = true }
 libc = { version = "0.2.21", optional = true }
 
 [target.'cfg(target_os = "linux")'.dependencies]
-alsa = ">=0.9.0, <0.12" # bumped upper bound for cpal 0.17 compat
+alsa = ">=0.9.0, <0.13" # bumped upper bound for cpal 0.19 compat (alsa 0.12)
 libc = "0.2.21"
 
 [target.'cfg(target_os = "ios")'.dependencies]
